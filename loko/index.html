@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Социальная сеть Loko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-left">
+        <a class="logo" href="#" data-page="feed">Социальная сеть <span>Loko</span></a>
+        <div class="search-bar">
+            <input type="text" placeholder="Поиск людей, публикаций и сообществ">
+        </div>
+    </div>
+    <div class="header-right">
+        <a href="#" data-page="feed">Уведомления</a>
+        <a class="profile-link" href="#" data-page="profile">Мой профиль</a>
+    </div>
+</header>
+
+<!-- LAYOUT -->
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <nav>
+            <a class="nav-link active" data-page="feed">Лента</a>
+            <a class="nav-link" data-page="messages">Сообщения</a>
+            <a class="nav-link" data-page="friends">Друзья</a>
+            <a class="nav-link" data-page="communities">Сообщества</a>
+            <a class="nav-link" data-page="saved">Сохранённое</a>
+        </nav>
+        <div class="bottom-links">
+            <a class="nav-link" data-page="settings">Настройки</a>
+            <a class="nav-link" data-page="help">Помощь</a>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- ===== FEED PAGE ===== -->
+        <div class="page active" id="page-feed">
+            <h1 class="page-title">Лента</h1>
+
+            <div class="card create-post">
+                <textarea placeholder="Чем хотите поделиться?&#10;Расскажите о своём дне или задайте вопрос..."></textarea>
+                <div class="post-actions">
+                    <div class="post-actions-left">
+                        <button>Добавить фото</button>
+                        <button>Прикрепить файл</button>
+                    </div>
+                    <button class="btn-publish">Опубликовать</button>
+                </div>
+            </div>
+
+            <div class="card post-card">
+                <div class="post-header">
+                    <div class="post-avatar avatar-purple">АС</div>
+                    <div class="post-author-info">
+                        <div class="post-author-name">Анна Смирнова</div>
+                        <div class="post-meta">Сегодня в 10:24</div>
+                    </div>
+                    <button class="post-menu">···</button>
+                </div>
+                <div class="post-text">Начала утро с прогулки без телефона — и заметила столько интересного вокруг. Иногда лучший способ перезагрузиться — просто выйти из дома. А что помогает вам переключиться?</div>
+                <div class="post-footer">
+                    <button class="like-btn">Нравится · 24</button>
+                    <button class="comment-btn">Комментарии · 6</button>
+                    <button class="share-btn">Поделиться</button>
+                </div>
+            </div>
+
+            <div class="card post-card">
+                <div class="post-header">
+                    <div class="post-avatar avatar-green">ДК</div>
+                    <div class="post-author-info">
+                        <div class="post-author-name">Дизайн каждый день</div>
+                        <div class="post-meta">Сегодня в 09:45 · Сообщество</div>
+                    </div>
+                    <button class="post-menu">···</button>
+                </div>
+                <div class="post-text">Маленький челлендж на неделю: каждый день находить один пример хорошего дизайна в обычной жизни. Вывеска, упаковка или любимая чашка — подойдёт всё! Делитесь находками в комментариях.</div>
+                <div class="post-footer">
+                    <button class="like-btn">Нравится · 58</button>
+                    <button class="comment-btn">Комментарии · 12</button>
+                    <button class="share-btn">Поделиться</button>
+                </div>
+            </div>
+
+            <div class="card post-card">
+                <div class="post-header">
+                    <div class="post-avatar avatar-orange">МВ</div>
+                    <div class="post-author-info">
+                        <div class="post-author-name">Михаил Волков</div>
+                        <div class="post-meta">Вчера в 18:30</div>
+                    </div>
+                    <button class="post-menu">···</button>
+                </div>
+                <div class="post-text">Собираем компанию на настольные игры в субботу. Будут знакомые хиты и пара новых игр — правила объясним на месте. Новичкам тоже будем рады! Кто с нами?</div>
+                <div class="post-footer">
+                    <button class="like-btn">Нравится · 17</button>
+                    <button class="comment-btn">Комментарии · 8</button>
+                    <button class="share-btn">Поделиться</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== PROFILE PAGE ===== -->
+        <div class="page" id="page-profile">
+            <h1 class="page-title">Мой профиль</h1>
+
+            <div class="card profile-card">
+                <div class="profile-header-card">
+                    <div class="profile-avatar-large">
+                        <div class="avatar-placeholder">АО</div>
+                    </div>
+                    <div class="profile-info">
+                        <div class="profile-name">Алексей Орлов</div>
+                        <div class="profile-username">@alex_orlov · В сети</div>
+                        <div class="profile-location">Москва · В Loko с ноября 2026</div>
+                        <div class="profile-bio">Люблю городские прогулки, настольные игры и хорошие истории. Здесь делюсь находками и знакомлюсь с интересными людьми.</div>
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">1</div>
+                                <div class="stat-label">публикация</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">6</div>
+                                <div class="stat-label">друзей</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">3</div>
+                                <div class="stat-label">сообщества</div>
+                            </div>
+                        </div>
+                        <button class="btn-edit-profile">Редактировать профиль</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="section-title">О себе</div>
+                <div class="interests-label">Интересы</div>
+                <div class="interests-tags">
+                    <span class="interest-tag">Прогулки</span>
+                    <span class="interest-tag">Настольные игры</span>
+                    <span class="interest-tag">Дизайн</span>
+                </div>
+            </div>
+
+            <h2 class="my-posts-title">Мои публикации · 1</h2>
+
+            <div class="card post-card">
+                <div class="post-header">
+                    <div class="post-author-info">
+                        <div class="post-author-name">Алексей Орлов</div>
+                        <div class="post-meta">Сегодня в 11:15</div>
+                    </div>
+                </div>
+                <div class="post-text">Всем привет! Осваиваюсь в Loko и собираю здесь всё, что вдохновляет: интересные места, идеи для выходных и разговоры с друзьями. Рад видеть знакомые лица — давайте чаще быть на связи!</div>
+                <div class="post-footer">
+                    <button class="like-btn">Нравится · 12</button>
+                    <button class="comment-btn">Комментарии · 3</button>
+                    <button class="share-btn">Поделиться</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== MESSAGES PAGE ===== -->
+        <div class="page" id="page-messages">
+            <h1 class="page-title">Сообщения</h1>
+
+            <div class="tabs-row">
+                <a class="tab-link active" data-tab="all-msgs">Все сообщения · 3</a>
+                <a class="tab-link" data-tab="unread-msgs">Непрочитанные · 1</a>
+            </div>
+
+            <div class="messages-layout card">
+                <div class="dialogs-panel">
+                    <input type="text" class="dialog-search" placeholder="Найти диалог">
+
+                    <div class="dialog-item active" data-dialog="volkov">
+                        <div class="dialog-name">Михаил Волков</div>
+                        <div class="dialog-preview">Отлично, до субботы!</div>
+                        <div class="dialog-time">12:42</div>
+                    </div>
+
+                    <div class="dialog-item" data-dialog="smirnova">
+                        <div class="dialog-name">Анна Смирнова</div>
+                        <div class="dialog-preview">Спасибо за рекомендацию</div>
+                        <div class="dialog-time">Вчера</div>
+                    </div>
+
+                    <div class="dialog-item" data-dialog="design">
+                        <div class="dialog-name">Дизайн каждый день</div>
+                        <div class="dialog-preview">Новая встреча сообщества</div>
+                        <div class="dialog-time">Пн</div>
+                    </div>
+                </div>
+
+                <div class="chat-panel" id="chat-volkov">
+                    <div class="chat-header">
+                        <div class="chat-name">Михаил Волков</div>
+                        <div class="chat-status">В сети</div>
+                    </div>
+
+                    <div class="chat-date">Сегодня</div>
+
+                    <div class="chat-messages">
+                        <div class="message incoming">
+                            <div class="message-bubble">Привет! Ты с нами на настолки в субботу?</div>
+                            <div class="message-time">12:35</div>
+                        </div>
+
+                        <div class="message outgoing">
+                            <div class="message-bubble">Привет! Да, с удовольствием. Во сколько встречаемся?</div>
+                            <div class="message-time">12:37</div>
+                        </div>
+
+                        <div class="message incoming">
+                            <div class="message-bubble">В 16:00 в «Точке». Нас уже пятеро, игры возьму с собой.</div>
+                            <div class="message-time">12:39</div>
+                        </div>
+
+                        <div class="message outgoing">
+                            <div class="message-bubble">Здорово! Тогда до встречи, принесу что-нибудь к чаю.</div>
+                            <div class="message-time">12:41</div>
+                        </div>
+
+                        <div class="message incoming">
+                            <div class="message-bubble">Отлично, до субботы!</div>
+                            <div class="message-time">12:42</div>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-area">
+                        <textarea placeholder="Напишите сообщение..."></textarea>
+                        <button class="btn-send">Отправить</button>
+                    </div>
+                </div>
+
+                <div class="chat-panel hidden" id="chat-smirnova">
+                    <div class="chat-header">
+                        <div class="chat-name">Анна Смирнова</div>
+                        <div class="chat-status">Была в сети 15 минут назад</div>
+                    </div>
+                    <div class="chat-date">Вчера</div>
+                    <div class="chat-messages">
+                        <div class="message incoming">
+                            <div class="message-bubble">Спасибо за рекомендацию!</div>
+                            <div class="message-time">18:20</div>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <textarea placeholder="Напишите сообщение..."></textarea>
+                        <button class="btn-send">Отправить</button>
+                    </div>
+                </div>
+
+                <div class="chat-panel hidden" id="chat-design">
+                    <div class="chat-header">
+                        <div class="chat-name">Дизайн каждый день</div>
+                        <div class="chat-status">Сообщество</div>
+                    </div>
+                    <div class="chat-date">Пн</div>
+                    <div class="chat-messages">
+                        <div class="message incoming">
+                            <div class="message-bubble">Новая встреча сообщества в эту пятницу!</div>
+                            <div class="message-time">10:00</div>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <textarea placeholder="Напишите сообщение..."></textarea>
+                        <button class="btn-send">Отправить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== FRIENDS PAGE ===== -->
+        <div class="page" id="page-friends">
+            <h1 class="page-title">Друзья</h1>
+
+            <div class="tabs-row">
+                <a class="tab-link active" data-tab="all-friends">Все друзья · 6</a>
+                <a class="tab-link" data-tab="requests-friends">Заявки · 2</a>
+                <a class="tab-link" data-tab="search-friends">Поиск друзей</a>
+            </div>
+
+            <div class="card">
+                <input type="text" class="search-input" placeholder="Найти друга по имени">
+            </div>
+
+            <div class="card" id="friends-requests">
+                <div class="section-title">Заявки в друзья · 2</div>
+
+                <div class="friend-request-item">
+                    <div class="friend-request-info">
+                        <div class="friend-request-name">Елена Морозова</div>
+                        <div class="friend-request-meta">3 общих друга</div>
+                    </div>
+                    <div class="friend-request-actions">
+                        <button class="btn-accept">Принять</button>
+                        <button class="btn-decline">Отклонить</button>
+                    </div>
+                </div>
+
+                <div class="friend-request-item">
+                    <div class="friend-request-info">
+                        <div class="friend-request-name">Дмитрий Соколов</div>
+                        <div class="friend-request-meta">Сообщество «Городские прогулки»</div>
+                    </div>
+                    <div class="friend-request-actions">
+                        <button class="btn-accept">Принять</button>
+                        <button class="btn-decline">Отклонить</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" id="friends-list">
+                <div class="section-title">Мои друзья</div>
+
+                <div class="friend-item">
+                    <div class="friend-info">
+                        <div class="friend-name">Анна Смирнова</div>
+                        <div class="friend-meta">В сети · Москва</div>
+                    </div>
+                    <button class="btn-write">Написать</button>
+                </div>
+
+                <div class="friend-item">
+                    <div class="friend-info">
+                        <div class="friend-name">Михаил Волков</div>
+                        <div class="friend-meta">В сети · Санкт-Петербург</div>
+                    </div>
+                    <button class="btn-write">Написать</button>
+                </div>
+
+                <div class="friend-item">
+                    <div class="friend-info">
+                        <div class="friend-name">Софья Белова</div>
+                        <div class="friend-meta">Была в сети 15 минут назад</div>
+                    </div>
+                    <button class="btn-write">Написать</button>
+                </div>
+
+                <div class="friend-item">
+                    <div class="friend-info">
+                        <div class="friend-name">Артём Лебедев</div>
+                        <div class="friend-meta">Был в сети сегодня</div>
+                    </div>
+                    <button class="btn-write">Написать</button>
+                </div>
+
+                <div class="friend-item">
+                    <div class="friend-info">
+                        <div class="friend-name">Мария Кузнецова</div>
+                        <div class="friend-meta">Была в сети вчера</div>
+                    </div>
+                    <button class="btn-write">Написать</button>
+                </div>
+
+                <div class="friend-item">
+                    <div class="friend-info">
+                        <div class="friend-name">Иван Петров</div>
+                        <div class="friend-meta">Был в сети вчера</div>
+                    </div>
+                    <button class="btn-write">Написать</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== COMMUNITIES PAGE ===== -->
+        <div class="page" id="page-communities">
+            <h1 class="page-title">Сообщества</h1>
+
+            <div class="tabs-row">
+                <a class="tab-link active" data-tab="my-communities">Мои сообщества · 3</a>
+                <a class="tab-link" data-tab="recommended-communities">Рекомендации</a>
+            </div>
+
+            <div class="card">
+                <input type="text" class="search-input" placeholder="Найти сообщество по интересам">
+            </div>
+
+            <div class="card community-card">
+                <div class="community-header">
+                    <div class="community-info">
+                        <div class="community-name">Дизайн каждый день</div>
+                        <div class="community-meta">Творчество · 12 480 участников</div>
+                    </div>
+                    <button class="btn-subscribed">Вы подписаны</button>
+                </div>
+                <div class="community-desc">Наблюдаем за дизайном вокруг нас, делимся находками и обсуждаем новые идеи.</div>
+            </div>
+
+            <div class="card community-card">
+                <div class="community-header">
+                    <div class="community-info">
+                        <div class="community-name">Городские прогулки</div>
+                        <div class="community-meta">Путешествия · 3 260 участников</div>
+                    </div>
+                    <button class="btn-subscribed">Вы подписаны</button>
+                </div>
+                <div class="community-desc">Необычные маршруты, тихие дворики и встречи с теми, кто любит свой город.</div>
+            </div>
+
+            <div class="card community-card">
+                <div class="community-header">
+                    <div class="community-info">
+                        <div class="community-name">Клуб настольных игр</div>
+                        <div class="community-meta">Увлечения · 856 участников</div>
+                    </div>
+                    <button class="btn-subscribed">Вы подписаны</button>
+                </div>
+                <div class="community-desc">Ищем компанию, выбираем игры и собираемся за одним столом.</div>
+            </div>
+
+            <div class="card community-card">
+                <div class="community-header">
+                    <div class="community-info">
+                        <div class="community-name">Книги и разговоры</div>
+                        <div class="community-meta">Рекомендация · 2 140 участников</div>
+                    </div>
+                    <button class="btn-join">Вступить</button>
+                </div>
+                <div class="community-desc">Читаем вместе и обсуждаем истории, которые хочется посоветовать друзьям.</div>
+            </div>
+        </div>
+
+        <!-- ===== SAVED PAGE ===== -->
+        <div class="page" id="page-saved">
+            <h1 class="page-title">Сохранённое</h1>
+            <p class="page-subtitle">Важные публикации всегда под рукой</p>
+
+            <div class="tabs-row">
+                <a class="tab-link active" data-tab="all-saved">Все публикации · 3</a>
+                <a class="tab-link" data-tab="ideas-saved">Идеи · 1</a>
+                <a class="tab-link" data-tab="weekend-saved">На выходные · 2</a>
+            </div>
+
+            <div class="card post-card">
+                <div class="post-header">
+                    <div class="post-avatar avatar-green">ДК</div>
+                    <div class="post-author-info">
+                        <div class="post-author-name">Дизайн каждый день</div>
+                        <div class="post-meta">Сегодня в 09:45 · Сообщество</div>
+                    </div>
+                    <button class="post-menu">···</button>
+                </div>
+                <div class="post-text">Маленький челлендж на неделю: каждый день находить один пример хорошего дизайна в обычной жизни. Вывеска, упаковка или любимая чашка — подойдёт всё! Делитесь находками в комментариях.</div>
+                <div class="post-footer">
+                    <button class="like-btn">Нравится · 58</button>
+                    <button class="comment-btn">Комментарии · 12</button>
+                    <button class="share-btn">Поделиться</button>
+                </div>
+                <span class="saved-label">Сохранено в подборку «Идеи»</span>
+            </div>
+
+            <div class="card post-card">
+                <div class="post-header">
+                    <div class="post-avatar avatar-orange">МВ</div>
+                    <div class="post-author-info">
+                        <div class="post-author-name">Михаил Волков</div>
+                        <div class="post-meta">Вчера в 18:30</div>
+                    </div>
+                    <button class="post-menu">···</button>
+                </div>
+                <div class="post-text">Собираем компанию на настольные игры в субботу. Будут знакомые хиты и пара новых игр — правила объясним на месте. Новичкам тоже будем рады! Кто с нами?</div>
+                <div class="post-footer">
+                    <button class="like-btn">Нравится · 17</button>
+                    <button class="comment-btn">Комментарии · 8</button>
+                    <button class="share-btn">Поделиться</button>
+                </div>
+                <span class="saved-label">Сохранено в подборку «На выходные»</span>
+            </div>
+
+            <div class="card post-card">
+                <div class="post-header">
+                    <div class="post-avatar avatar-purple">АС</div>
+                    <div class="post-author-info">
+                        <div class="post-author-name">Анна Смирнова</div>
+                        <div class="post-meta">Сегодня в 10:24</div>
+                    </div>
+                    <button class="post-menu">···</button>
+                </div>
+                <div class="post-text">Начала утро с прогулки без телефона — и заметила столько интересного вокруг. Иногда лучший способ перезагрузиться — просто выйти из дома. А что помогает вам переключиться?</div>
+                <div class="post-footer">
+                    <button class="like-btn">Нравится · 24</button>
+                    <button class="comment-btn">Комментарии · 6</button>
+                    <button class="share-btn">Поделиться</button>
+                </div>
+                <span class="saved-label">Сохранено в подборку «На выходные»</span>
+            </div>
+        </div>
+
+        <!-- ===== SETTINGS PAGE ===== -->
+        <div class="page" id="page-settings">
+            <h1 class="page-title">Настройки</h1>
+
+            <div class="settings-tabs">
+                <a class="tab-link active" data-tab="settings-basic">Основные</a>
+                <a class="tab-link" data-tab="settings-privacy">Приватность</a>
+                <a class="tab-link" data-tab="settings-notifications">Уведомления</a>
+            </div>
+
+            <div class="card settings-section" id="settings-basic">
+                <div class="section-title">Личные данные</div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Имя</label>
+                        <input type="text" value="Алексей">
+                    </div>
+                    <div class="form-group">
+                        <label>Фамилия</label>
+                        <input type="text" value="Орлов">
+                    </div>
+                </div>
+                <div class="form-group" style="margin-bottom:16px;">
+                    <label>Имя пользователя</label>
+                    <input type="text" value="@alex_orlov">
+                </div>
+                <div class="form-group" style="margin-bottom:16px;">
+                    <label>Электронная почта</label>
+                    <input type="email" value="alex.orlov@example.com">
+                </div>
+                <button class="btn-save">Сохранить изменения</button>
+            </div>
+
+            <div class="card settings-section" id="settings-privacy">
+                <div class="section-title">Приватность</div>
+                <div class="setting-row">
+                    <span>Кто видит мой профиль</span>
+                    <span class="setting-value">Все пользователи</span>
+                </div>
+                <div class="setting-row">
+                    <span>Кто может писать мне</span>
+                    <span class="setting-value">Только друзья</span>
+                </div>
+                <div class="setting-row">
+                    <span>Кто видит мои публикации</span>
+                    <span class="setting-value">Все пользователи</span>
+                </div>
+            </div>
+
+            <div class="card settings-section" id="settings-notifications">
+                <div class="section-title">Уведомления</div>
+                <div class="setting-row">
+                    <span>Личные сообщения</span>
+                    <span class="setting-value">Включены</span>
+                </div>
+                <div class="setting-row">
+                    <span>Заявки в друзья</span>
+                    <span class="setting-value">Включены</span>
+                </div>
+                <div class="setting-row">
+                    <span>Новости сообществ</span>
+                    <span class="setting-value off">Выключены</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== HELP PAGE ===== -->
+        <div class="page" id="page-help">
+            <h1 class="page-title">Помощь</h1>
+            <p class="page-subtitle">Подскажем, как освоиться в Loko</p>
+
+            <div class="card">
+                <div class="section-title">Какой у вас вопрос?</div>
+                <input type="text" class="search-input" placeholder="Например, как изменить профиль">
+            </div>
+
+            <div class="help-categories">
+                <div class="help-category-card">
+                    <h3>Аккаунт</h3>
+                    <p>Профиль и безопасность</p>
+                </div>
+                <div class="help-category-card">
+                    <h3>Общение</h3>
+                    <p>Друзья и сообщения</p>
+                </div>
+                <div class="help-category-card">
+                    <h3>Публикации</h3>
+                    <p>Лента и сообщества</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="section-title">Популярные вопросы</div>
+                <div class="faq-item">
+                    <div class="faq-question">Как изменить информацию о себе?</div>
+                    <div class="faq-answer">Откройте «Мой профиль» и нажмите «Редактировать профиль». Личные данные также доступны в настройках.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Как сохранить публикацию?</div>
+                    <div class="faq-answer">Откройте меню публикации и выберите сохранение. Пост появится в разделе «Сохранённое».</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Как ограничить личные сообщения?</div>
+                    <div class="faq-answer">В настройках приватности выберите, кто может писать вам: все пользователи или только друзья.</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="section-title">Не нашли ответ?</div>
+                <p class="faq-answer" style="margin-top:8px;">Опишите ситуацию — мы поможем разобраться.</p>
+                <button class="btn-support">Написать в поддержку</button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- RIGHT PANEL -->
+    <aside class="right-panel">
+        <a href="#">О платформе</a>
+        <a href="#">Правила</a>
+        <a href="#">Конфиденциальность</a>
+    </aside>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
